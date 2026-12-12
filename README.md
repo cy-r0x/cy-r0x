@@ -18,11 +18,6 @@ Served **450+ concurrent users** and **2,600+ submissions** in live contests on 
 | [JudgeServer](https://github.com/cy-r0x/JudgeServer) | Auth (RBAC + JWT), problem setting, submissions, real-time standings | Go · PostgreSQL |
 | [JudgeEngine](https://github.com/cy-r0x/JudgeEngine) | Sandboxed compile & run with `isolate` + cgroups, fed by RabbitMQ behind HAProxy | Go · RabbitMQ · Prometheus |
 | [JudgeClient](https://github.com/cy-r0x/JudgeClient) | Contest UI with code editor and real-time submission status | Next.js · TailwindCSS |
-
-**OpenClaw**: self-hosted server observability and disaster recovery. Samples host metrics, triggers recovery automatically, posts incident reports to Telegram, and runs natural-language shell commands behind an allowlist with owner approval.
-
-**[rag-vector-engine](https://github.com/cy-r0x/rag-vector-engine)**: multi-tenant RAG-as-a-service with OCR ingestion, tenant-isolated vector partitions, and answers streamed over WebSockets.
-
 ---
 
 #### 🏆 Competitive Programming
